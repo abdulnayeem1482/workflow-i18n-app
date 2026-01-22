@@ -1,1 +1,43 @@
-/* You can add global styles to this file, and also import other style files */
+/* ===================================================== */
+/* Global base typography                                */
+/* ===================================================== */
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+
+  font-family: "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+
+  color: #1f2933;
+}
+
+/* ===================================================== */
+/* Language-based background themes                      */
+/* ===================================================== */
+
+body.theme-en {
+  background-image: url("https://wallpapercat.com/w/full/7/9/c/293012-3840x2160-desktop-4k-new-york-wallpaper.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+body.theme-ja {
+  background-image: url("https://w0.peakpx.com/wallpaper/526/915/HD-wallpaper-kyoto-old-town-japanese-town-old-kimono-geisha-japan-kyoto-traditionel-scenery-street.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Allow background to pass through shell */
+app-root,
+app-main-layout,
+.layout,
+main {
+  background: transparent !important;
+}

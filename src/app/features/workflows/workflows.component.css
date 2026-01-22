@@ -1,0 +1,45 @@
+:host {
+  display: block;
+  padding: 16px;
+  background-color: rgba(255, 255, 255, 0.5); /* ultra transparent */
+  backdrop-filter: blur(12px); /* stronger blur */
+  border-radius: 12px;
+}
+
+h2 {
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+button {
+  margin-right: 8px;
+}
+
+table {
+  width: 100%;
+  margin-top: 16px;
+  overflow-x: auto;
+  display: block;
+  background: transparent;
+}
+
+.mat-header-row {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.mat-row:hover {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+@media screen and (max-width: 600px) {
+  table,
+  th,
+  td {
+    font-size: 12px;
+  }
+
+  button {
+    margin-right: 4px;
+    font-size: 12px;
+  }
+}

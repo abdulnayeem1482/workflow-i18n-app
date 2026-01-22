@@ -1,0 +1,17 @@
+<div class="login-page dual-theme">
+  <div class="login-half left"></div>
+  <div class="login-half right"></div>
+
+  <div class="login-card">
+    <h2>{{ 'LOGIN.TITLE' | translate }}</h2>
+
+    <input
+      type="text"
+      placeholder="{{ 'LOGIN.USERNAME' | translate }}"
+      #username />
+
+    <button (click)="login(username.value)">
+      {{ 'LOGIN.BUTTON' | translate }}
+    </button>
+  </div>
+</div>

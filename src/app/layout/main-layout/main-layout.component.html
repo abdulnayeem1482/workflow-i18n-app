@@ -1,0 +1,25 @@
+<header>
+  <h1>{{ 'APP.TITLE' | translate }}</h1>
+</header>
+
+<div class="layout">
+  <aside>
+    <ul>
+      <li>
+  <a routerLink="/app/dashboard">
+    {{ 'NAV.DASHBOARD' | translate }}
+  </a>
+</li>
+<li>
+  <a routerLink="/app/workflows">
+    {{ 'NAV.WORKFLOWS' | translate }}
+  </a>
+</li>
+
+    </ul>
+  </aside>
+
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+</div>

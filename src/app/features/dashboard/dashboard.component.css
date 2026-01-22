@@ -1,0 +1,80 @@
+.dashboard-container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: inherit;
+  color: var(--ink-main);
+}
+
+.dashboard-container h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.dashboard-container p {
+  font-size: 15px;
+  margin-bottom: 24px;
+  color: #374151;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* ===== ULTRA TRANSPARENT GLASS CARDS ===== */
+.card {
+  background-color: rgba(255, 255, 255, 0.55); /* lower opacity */
+  backdrop-filter: blur(12px); /* stronger blur */
+
+  border-radius: 12px;
+  padding: 20px;
+
+  flex: 1 1 250px;
+  display: flex;
+  align-items: center;
+
+  box-shadow: 
+    0 4px 8px rgba(0,0,0,0.05), 
+    0 12px 24px rgba(0,0,0,0.06);
+
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: default;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 
+    0 6px 12px rgba(0,0,0,0.06), 
+    0 14px 28px rgba(0,0,0,0.1);
+}
+
+.card-icon {
+  font-size: 36px;
+  margin-right: 14px;
+  padding: 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(255,255,255,0.2), rgba(255,255,255,0.05));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-icon {
+  transform: scale(1.08);
+}
+
+.card-content h3 {
+  margin: 0 0 4px 0;
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.card-content p {
+  margin: 0;
+  font-size: 14px;
+  color: #4b5563;
+}

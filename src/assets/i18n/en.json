@@ -1,0 +1,43 @@
+{
+  "APP": {
+    "TITLE": "Workflow Management System"
+  },
+  "LOGIN": {
+    "TITLE": "Login",
+    "USERNAME": "Username",
+    "BUTTON": "Login"
+  },
+  "NAV": {
+    "DASHBOARD": "Dashboard",
+    "WORKFLOWS": "Workflows"
+  },
+  "DASHBOARD": {
+    "TITLE": "Dashboard",
+    "WELCOME": "Welcome to the Workflow System",
+    "WORKFLOWS": "Workflows",
+    "NOTIFICATIONS": "Notifications",
+    "ACTIVITY": "Activity"
+  },
+  "WORKFLOWS": {
+    "TITLE": "Workflows",
+    "ADD": "Add Workflow",
+    "ADD_PROMPT": "Enter workflow name",
+    "EDIT": "Edit Workflow",
+    "EDIT_PROMPT": "Edit workflow name",
+    "DELETE_CONFIRM": "Are you sure you want to delete this workflow?",
+    "NAME": "Name",
+    "STATUS": "Status",
+    "ACTIONS": "Actions",
+    "SUCCESS_ADD": "Workflow added successfully",
+    "SUCCESS_EDIT": "Workflow updated successfully",
+    "SUCCESS_DELETE": "Workflow deleted successfully"
+  },
+  "COMMON": {
+    "EDIT": "Edit",
+    "DELETE": "Delete",
+    "SAVE": "Save",
+    "CANCEL": "Cancel",
+    "YES": "Yes",
+    "NO": "No"
+  }
+}
